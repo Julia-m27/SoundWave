@@ -1,0 +1,807 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #EDEAE7;
+    color: #222;
+}
+
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+
+
+.header {
+    width: 100%;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2A2A2A;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #2A2A2A;
+    max-height: 100px;
+}
+
+.header .logo img {
+    width: 160px;  
+    height: auto;
+    object-fit: contain; 
+}
+
+.nav {
+    display: flex;
+    gap: 55px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #F2E9E4;
+    font-weight: 500;
+    transition: 0.2s;
+    font-size: 23px;
+}
+
+.nav a:hover {
+    color: #a40000;
+}
+
+.header-icons {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.profile-icon{
+    font-size: 55px;
+    margin-top:-3px;
+    margin-right:-20px;
+}
+
+.cart-toggle{
+    font-size: 40px;
+    margin-top:-5px;
+}
+
+.header-icons i {
+    cursor: pointer;
+    color: #F2E9E4;
+    transition: 0.2s;
+    background-color: none;
+    text-decoration: none;
+    gap:70px;
+    margin-top: -8px;
+}
+
+.header-icons button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+.header-icons a {
+    text-decoration: none;
+}
+
+.header-icons i:hover {
+    color: #a40000;
+    text-shadow: 0 0 8px rgba(164, 0, 0, 0.425);
+}
+
+
+
+
+
+.hero {
+    height: 100vh;
+    background: url("images/Home-page.png") center/cover no-repeat;
+    display: flex;
+    justify-content: flex-end;   
+    align-items: flex-start;     
+    padding-right: 8%;
+    padding-top: 18%;            
+    margin-top: 90px;
+}
+
+.hero-content {
+    max-width: 600px;
+    text-align: right;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: 700;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.755);
+}
+
+
+
+
+.about{
+    margin-top: 20px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 5%;
+    overflow: visible;
+}
+
+.about-text {
+    flex:2;
+    margin-top: -160px;
+    margin-right: -170px;
+}
+
+.about-text h2 {
+    margin-bottom: 55px;
+    color: #1c1c1c;
+    font-size: 70px;          
+    font-weight: 700;          
+    text-align: center;    
+    color: #222;                
+    letter-spacing: 1px;     
+    text-transform: uppercase; 
+}
+
+.about-text p {
+    font-size: 23px;
+    line-height: 1.7;
+    color:#1c1c1c;
+    max-width: 100%;
+}
+
+.about-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    overflow: visible;
+    margin-top: -150px;
+}
+
+.about-image img {
+    width: 700px;     
+    max-width: none;
+    margin-right: -143px;
+    border-radius: 0;
+}
+
+
+
+
+
+
+#instruments .instrument-carousel {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#instruments .card {
+    width: 230px;
+    height: 330px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+    margin-bottom: 30px;
+}
+
+#instruments .card:hover {
+    transform: translateY(-20px);
+}
+
+#instruments h2 {
+    font-size: 65px;          
+    font-weight: 700;          
+    text-align: center;    
+    color: #222;          
+    margin-bottom: 120px;       
+    letter-spacing: 1px;     
+    text-transform: uppercase; 
+}
+
+#instruments .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+#instruments .card-text {
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+}
+
+#instruments h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin:0;
+}
+
+#instruments h4 {
+    font-size: 13px;
+    font-weight: 400;
+    color: #555;
+    margin:0;
+}
+
+#instruments .info-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 17px;
+}
+
+#instruments .price {
+    font-weight: 700;
+    color: #222;
+}
+
+#instruments .card-button {
+    background: #A40000;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+#instruments .card-button:hover {
+    background: #d20303;
+}
+
+
+
+.carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+}
+
+.carousel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+}
+
+
+
+.card {
+    min-width: 220px;
+    max-width: 220px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: left;
+    scroll-snap-align: start;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    font-size: 1rem;
+    margin: 6px 0;
+}
+
+.price {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.card button {
+    background: #A40000;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.card button:hover {
+    background: #c30303;
+}
+
+
+
+section {
+    scroll-margin-top: 120px;
+}
+
+
+
+#vynil {
+  padding-top: 140px; 
+  margin-top: 0;
+}
+
+/* Vynils Section Title */
+#vynil h2 {
+    font-size: 65px;
+    font-weight: 700;
+    text-align: center;
+    color: #222222;
+    margin-bottom: 130px;
+    margin-top: -50px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Row of Vinyl Cards */
+.vinyl-row {
+display: grid;
+    grid-template-columns: repeat(auto-fill, 220px); /* fixed column width */
+    gap: 20px;
+    justify-content: center; /* perfectly centers grid */
+    margin: 0 auto;
+    margin-top: -40px;
+}
+
+/* Individual Vinyl Card */
+.vinyl-card {
+    width: 220px; /* fixed width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    margin-bottom: 40px;
+}
+
+/* Vinyl Card Hover Effect */
+.vinyl-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 30px rgba(122, 122, 122, 0.405);
+    transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+/* Vinyl Image */
+.vinyl-card img {
+    width: 220px; /* match card width */
+    height: 220px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: none; /* remove shadow */
+}
+
+/* Card Text Container */
+.vinyl-card .card-text {
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+/* Vinyl Title */
+.vinyl-card .card-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: #222222;
+    margin: 0px;
+}
+
+/* Vinyl Brand */
+.vinyl-card .card-brand {
+    font-size: 12px;
+    font-weight: 400;
+    color: #555555;
+    margin: 0px;
+}
+
+/* Info Wrapper (Price + Button) */
+.vinyl-card .info-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Vinyl Price */
+.vinyl-card .price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #222222;
+}
+
+/* Add to Cart Button */
+.vinyl-card .card-button {
+    background-color: #A40000;
+    color: #ffffff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: background 0.2s ease;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+/* Button Hover Effect */
+.vinyl-card .card-button:hover {
+    background-color: #C30303;
+}
+
+
+
+
+
+
+
+
+
+.posters-carousel {
+    display: flex;
+    gap: 20px;             /* space between cards */
+    justify-content: center; /* center the cards horizontally */
+    flex-wrap: wrap;        /* wrap to next line if needed */
+}
+
+
+.posters-carousel .card {
+    flex: 0 0 auto;
+    width: 250px;
+    height: 320px;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    position: relative;
+    transition: transform 0.3s ease;
+    margin-bottom: 70px;
+}
+
+.posters-carousel .card:hover {
+    transform: translateY(-25px);
+}
+
+.posters-carousel .card-text {
+     position: absolute;
+    top: 0;          
+    left: 0;
+    width: 100%;
+    height: 100%;   
+    padding: 15px;
+    border-radius: 15px;
+    color: #fff;
+    box-sizing: border-box;
+    background: rgba(0,0,0,0.57);  
+    backdrop-filter: blur(0.3px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 5px;
+    overflow: hidden;
+}
+
+#posters h2 {
+    font-size: 65px;          
+    font-weight: 700;          
+    text-align: center;    
+    color: #222;          
+    margin-top: 30px;
+    margin-bottom: 90px;       
+    letter-spacing: 1px;     
+    text-transform: uppercase; 
+}
+
+.posters-carousel .card-text h3 {
+   font-size: 1.1rem;
+    margin: 0;
+    margin-top: 50px;
+}
+
+.posters-carousel .card-text h4 {
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: 200;
+}
+
+.posters-carousel .price {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.posters-carousel .info-wrapper {
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.posters-carousel .card-text button {
+    top: 15px;
+    left: 15px;
+    height: 30px;
+    padding: 0 8px;
+    font-size: 0.85rem;
+    border-radius: 8px;
+    cursor: pointer;
+    position: static; 
+}
+
+.posters-carousel .card-text button:hover {
+    background: #c30303;
+}
+
+
+.carousel-wrapper {
+    padding: 20px 0;
+}
+
+
+
+
+
+#accessories {
+    background: #8c0000;
+    padding: 60px 5%;
+    border-radius: 20px;
+    margin: 60px 3%;
+    text-align: center;
+}
+
+#accessories h2 {
+    margin-top: -100px;
+    margin-bottom: 30px;
+    font-weight: 700;
+    padding: 0 10px;
+                
+    font-size: 65px;                 
+    text-align: center;    
+    color: #222;               
+    letter-spacing: 1px;     
+    text-transform: uppercase;
+    text-shadow: 0 4px 0 rgba(179, 0, 0, 0.46);
+}
+
+
+.accessories-carousel {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 35px;
+    justify-items: center;
+}
+
+.accessories-carousel .card {
+    width: 100%;        
+    max-width: 600px;   
+    height: 220px;      
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: flex-end;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.accessories-carousel .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(33, 33, 33, 0.581);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.accessories-carousel .card img {
+    display: none;
+}
+
+
+.accessories-carousel .card-text {
+    width: 100%;
+    padding: 18px;
+    
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.827);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.accessories-carousel .card h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+.accessories-carousel .card-text h4 {
+    font-size: 14px;     
+    font-weight: 400;        
+    margin: 0;               
+    color: #fff;             
+}
+.accessories-carousel .price {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+
+.accessories-carousel .card button {
+    background: #A40000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.accessories-carousel .card button:hover {
+    background: #c30303;
+}
+
+
+
+
+
+
+footer {
+    background: #222;
+    color: #fff;
+    padding: 40px 20px;
+}
+
+
+.footer-content {
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px; 
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-col.logo-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    gap: 10px; 
+}
+
+.footer-col.logo-col img {
+    width: 230px; 
+    height: auto;
+    margin-left: -140px; 
+    margin-top: -80px;
+}
+
+.footer-col.logo-col h2 {
+    font-size: 15px; 
+    color: #aca19b;
+    margin-left: -120px; 
+    line-height: 1.6;
+    margin-top:  -50px;
+}
+
+
+
+.footer-col h4 {
+    font-size: 22px;
+  margin-bottom: 15px;
+  color: #aca19b;
+}
+
+.footer-col h4:hover{
+    color:#b00000;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin: 8px 0;
+}
+
+.footer-col ul li a {
+    color: #aca19b;
+    text-decoration: none;
+
+}
+
+.footer-col ul li a:hover {
+    color: white;
+}
+
+.email-form {
+    margin-top: 30px;
+    display: flex;
+    width: 100%;
+  max-width:250px;
+}
+
+.email-form input {
+    flex: 1;
+  padding: 0 10px;
+  height: 38px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+
+.email-form button {
+    background: #8c0000;
+    border: none;
+    padding: 0 12px; 
+    color: white;
+    border-radius: 0 12px 12px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px; 
+}
+
+.email-form button:hover {
+    background: #6a0000;
+}
